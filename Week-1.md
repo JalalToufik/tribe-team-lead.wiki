@@ -1,3 +1,5 @@
+### Sprint 1
+
 Hier ben ik net kennis gaan maken met de eerste jaars studenten. Ik ben ze gaan helpen doormiddel rond te lopen en het concept "responsive design" verder uit te leggen met daarbij de tips een tricks. 
 
 Bewijslast:
